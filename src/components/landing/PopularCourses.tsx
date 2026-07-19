@@ -1,6 +1,9 @@
 import { Star, Users, BookOpen } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 export function PopularCourses() {
+  const t = useTranslations('landing.popularCourses');
+
   const courses = [
     {
       title: 'Web Design & Development',
@@ -32,10 +35,9 @@ export function PopularCourses() {
     <section className="py-20 bg-purple-50/50">
       <div className="max-w-7xl mx-auto px-6 space-y-12">
         <div className="text-center space-y-4">
-          <h2 className="text-4xl font-bold text-indigo-950">Our Popular Courses</h2>
+          <h2 className="text-4xl font-bold text-indigo-950">{t('title')}</h2>
           <p className="text-gray-500 max-w-2xl mx-auto">
-            Discover our most sought-after courses, carefully curated to meet the demands of today's learners.
-            Dive into engaging content crafted for success in every step of your educational journey.
+            {t('description')}
           </p>
         </div>
 
@@ -51,10 +53,10 @@ export function PopularCourses() {
               <div className="space-y-4 px-2">
                 <div className="flex items-center gap-4">
                   <span className="bg-purple-50 text-purple-600 text-[10px] font-bold px-3 py-1 rounded-full flex items-center gap-1">
-                    <BookOpen className="w-3 h-3" /> {course.lectures} Classes
+                    <BookOpen className="w-3 h-3" /> {course.lectures} {t('classes')}
                   </span>
                   <span className="bg-purple-50 text-purple-600 text-[10px] font-bold px-3 py-1 rounded-full flex items-center gap-1">
-                    <Users className="w-3 h-3" /> {course.students} Students
+                    <Users className="w-3 h-3" /> {course.students} {t('students')}
                   </span>
                 </div>
                 <h3 className="text-xl font-bold text-indigo-950 group-hover:text-purple-600 transition-colors">

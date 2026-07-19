@@ -1,7 +1,10 @@
 import { Globe, MessageCircle, Camera, Briefcase } from 'lucide-react';
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 
 export function Footer() {
+  const t = useTranslations('landing.footer');
+
   return (
     <footer className="bg-indigo-950 text-white pt-20 pb-10 px-6">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
@@ -10,8 +13,7 @@ export function Footer() {
             EduFlow<span className="text-purple-400">.</span>
           </Link>
           <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
-            Explore a transformative approach to skill development on our online learning platform.
-            Uncover a new realm of learning experiences and elevate your expertise in unique ways.
+            {t('description')}
           </p>
           <div className="flex gap-4">
             <SocialIcon icon={Globe} />
@@ -22,38 +24,38 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="font-bold mb-8">Company</h4>
+          <h4 className="font-bold mb-8">{t('company.title')}</h4>
           <ul className="space-y-4 text-gray-400 text-sm">
-            <li><FooterLink label="About Us" /></li>
-            <li><FooterLink label="Services" /></li>
-            <li><FooterLink label="Community" /></li>
-            <li><FooterLink label="Testimonials" /></li>
+            <li><FooterLink label={t('company.about')} /></li>
+            <li><FooterLink label={t('company.services')} /></li>
+            <li><FooterLink label={t('company.community')} /></li>
+            <li><FooterLink label={t('company.testimonials')} /></li>
           </ul>
         </div>
 
         <div>
-          <h4 className="font-bold mb-8">Support</h4>
+          <h4 className="font-bold mb-8">{t('support.title')}</h4>
           <ul className="space-y-4 text-gray-400 text-sm">
-            <li><FooterLink label="Help Center" /></li>
-            <li><FooterLink label="Tweet @ Us" /></li>
-            <li><FooterLink label="Webinars" /></li>
-            <li><FooterLink label="Feedback" /></li>
+            <li><FooterLink label={t('support.helpCenter')} /></li>
+            <li><FooterLink label={t('support.tweetUs')} /></li>
+            <li><FooterLink label={t('support.webinars')} /></li>
+            <li><FooterLink label={t('support.feedback')} /></li>
           </ul>
         </div>
 
         <div>
-          <h4 className="font-bold mb-8">Links</h4>
+          <h4 className="font-bold mb-8">{t('links.title')}</h4>
           <ul className="space-y-4 text-gray-400 text-sm">
-            <li><FooterLink label="Courses" /></li>
-            <li><FooterLink label="Become Teacher" /></li>
-            <li><FooterLink label="Services" /></li>
-            <li><FooterLink label="All In One" /></li>
+            <li><FooterLink label={t('links.courses')} /></li>
+            <li><FooterLink label={t('links.becomeTeacher')} /></li>
+            <li><FooterLink label={t('links.services')} /></li>
+            <li><FooterLink label={t('links.allInOne')} /></li>
           </ul>
         </div>
       </div>
 
       <div className="max-w-7xl mx-auto pt-10 border-t border-white/10 text-center text-gray-500 text-xs">
-        Copyright © 2024 EduFlow. All rights reserved.
+        {t('copyright')}
       </div>
     </footer>
   );

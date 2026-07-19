@@ -3,8 +3,11 @@
 import { Button } from '@/components/ui/button';
 import { Play } from 'lucide-react';
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 
 export function Hero() {
+  const t = useTranslations('landing.hero');
+
   return (
     <section className="relative pt-32 pb-20 overflow-hidden">
       {/* Background decoration */}
@@ -13,23 +16,25 @@ export function Hero() {
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
         <div className="space-y-8">
           <h1 className="text-5xl lg:text-6xl font-extrabold text-indigo-950 leading-[1.1]">
-            Develop your <br />
-            skills in a new <br />
-            and unique way
+            {t('title').split('\n').map((line, i) => (
+              <span key={i}>
+                {line}
+                <br />
+              </span>
+            ))}
           </h1>
           <p className="text-gray-500 text-lg max-w-md leading-relaxed">
-            Explore a transformative approach to skill development on our online learning platform.
-            Uncover a new realm of learning experiences and elevate your expertise in unique ways.
+            {t('description')}
           </p>
           <div className="flex flex-wrap items-center gap-6">
             <Button className="bg-purple-600 hover:bg-purple-700 text-white rounded-full px-8 py-6 text-lg">
-              Enroll Now
+              {t('enrollNow')}
             </Button>
             <button className="flex items-center gap-3 text-indigo-950 font-semibold hover:text-purple-600 transition-colors group">
               <div className="w-12 h-12 rounded-full border-2 border-purple-200 flex items-center justify-center group-hover:bg-purple-50 transition-colors">
                 <Play className="w-5 h-5 fill-purple-600 text-purple-600" />
               </div>
-              What's EduFlow?
+              {t('whatIsEduflow')}
             </button>
           </div>
         </div>
@@ -50,13 +55,13 @@ export function Hero() {
                    📚
                 </div>
                 <div>
-                   <p className="font-bold text-indigo-950 text-sm">50+ Online Courses</p>
-                   <p className="text-xs text-gray-500">Explore and enjoy</p>
+                   <p className="font-bold text-indigo-950 text-sm">{t('statsTitle')}</p>
+                   <p className="text-xs text-gray-500">{t('statsSubtext')}</p>
                 </div>
              </div>
 
              <div className="absolute bottom-10 right-0 bg-white p-4 rounded-2xl shadow-xl space-y-2">
-                <p className="font-bold text-indigo-950 text-sm">10k+ Online Students</p>
+                <p className="font-bold text-indigo-950 text-sm">{t('studentsTitle')}</p>
                 <div className="flex -space-x-3">
                    {[1,2,3,4].map(i => (
                       <div key={i} className="w-8 h-8 rounded-full border-2 border-white bg-gray-300" />
@@ -72,3 +77,4 @@ export function Hero() {
     </section>
   );
 }
+

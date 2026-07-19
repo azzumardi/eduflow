@@ -1,25 +1,28 @@
 import { GraduationCap, BookOpen, Users, Video } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 export function Benefits() {
+  const t = useTranslations('landing.benefits');
+
   const benefits = [
     {
-      title: 'Online Degrees',
-      description: 'Earn accredited degrees from the comfort of your home, opening doors to a world of possibilities.',
+      title: t('items.onlineDegrees.title'),
+      description: t('items.onlineDegrees.description'),
       icon: GraduationCap,
     },
     {
-      title: 'Short Courses',
-      description: 'Enhance your skills with our concise and focused short courses, designed for quick and effective learning.',
+      title: t('items.shortCourses.title'),
+      description: t('items.shortCourses.description'),
       icon: BookOpen,
     },
     {
-      title: 'Training From Experts',
-      description: 'Immerse yourself in knowledge with industry experts guiding you through hands-on experience.',
+      title: t('items.training.title'),
+      description: t('items.training.description'),
       icon: Users,
     },
     {
-      title: '1.5k+ Video Courses',
-      description: 'Dive into a vast library of over 1.5k video courses covering many subjects, offering a visual learning experience.',
+      title: t('items.videoCourses.title'),
+      description: t('items.videoCourses.description'),
       icon: Video,
     },
   ];
@@ -35,9 +38,7 @@ export function Benefits() {
         </div>
 
         <div className="space-y-12">
-          <h2 className="text-4xl font-bold text-indigo-950 leading-tight">
-            Benefits From Our Online <br /> Learning
-          </h2>
+          <h2 className="text-4xl font-bold text-indigo-950 leading-tight" dangerouslySetInnerHTML={{ __html: t('title') }} />
           <div className="space-y-8">
             {benefits.map((benefit) => (
               <div key={benefit.title} className="flex gap-6">

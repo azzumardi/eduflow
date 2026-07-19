@@ -1,0 +1,172 @@
+{
+  "common": {
+    "title": "Eduflow",
+    "home": "Beranda",
+    "courses": "Kursus",
+    "login": "Masuk",
+    "register": "Daftar",
+    "logout": "Keluar",
+    "dashboard": "Dasbor"
+  },
+  "landing": {
+    "navbar": {
+      "courses": "Kursus",
+      "teachers": "Pengajar",
+      "offers": "Penawaran",
+      "contact": "Kontak",
+      "signIn": "Masuk",
+      "freeTrial": "Coba Gratis"
+    },
+    "hero": {
+      "title": "Kembangkan keahlian Anda\ndengan cara baru\ndan unik",
+      "description": "Jelajahi pendekatan transformatif untuk pengembangan keahlian di platform pembelajaran online kami. Temukan dunia pembelajaran baru dan tingkatkan keahlian Anda dengan cara yang unik.",
+      "enrollNow": "Daftar Sekarang",
+      "whatIsEduflow": "Apa itu EduFlow?",
+      "statsTitle": "50+ Kursus Online",
+      "statsSubtext": "Jelajahi dan nikmati",
+      "studentsTitle": "10rb+ Siswa Online"
+    },
+    "searchCourses": {
+      "title": "Cari Kursus",
+      "placeholder": "Cari lebih dari 50+ kursus",
+      "button": "Cari"
+    },
+    "benefits": {
+      "title": "Keuntungan Dari Pembelajaran <br /> Online Kami",
+      "items": {
+        "onlineDegrees": {
+          "title": "Gelar Online",
+          "description": "Raih gelar terakreditasi dari kenyamanan rumah Anda, membuka pintu menuju berbagai kemungkinan."
+        },
+        "shortCourses": {
+          "title": "Kursus Singkat",
+          "description": "Tingkatkan keahlian Anda dengan kursus singkat kami yang ringkas dan terfokus, dirancang untuk pembelajaran cepat dan efektif."
+        },
+        "training": {
+          "title": "Pelatihan Dari Ahli",
+          "description": "Selami pengetahuan bersama para pakar industri yang membimbing Anda melalui pengalaman langsung."
+        },
+        "videoCourses": {
+          "title": "1.5rb+ Kursus Video",
+          "description": "Jelajahi perpustakaan luas berisi lebih dari 1.500 kursus video yang mencakup berbagai mata pelajaran, menawarkan pengalaman belajar visual."
+        }
+      }
+    },
+    "popularCourses": {
+      "title": "Kursus Populer Kami",
+      "description": "Temukan kursus kami yang paling banyak dicari, dikurasi secara cermat untuk memenuhi tuntutan para pembelajar masa kini. Selami konten menarik yang dirancang untuk kesuksesan di setiap langkah perjalanan pendidikan Anda.",
+      "classes": "Kelas",
+      "students": "Siswa"
+    },
+    "becomeInstructor": {
+      "subtitle": "Jika Anda Adalah Guru Bersertifikat",
+      "titlePart1": "Maka",
+      "titlePart2": "Jadilah Instruktur",
+      "description": "Buka peluang untuk menginspirasi dan mendidik dengan bergabung bersama tim instruktur kami. Jika Anda seorang guru bersertifikat, tingkatkan dampak Anda dan bagikan keahlian Anda dengan pembelajar di seluruh dunia.",
+      "perksTitle": "Nikmati Banyak Keuntungan",
+      "perks": {
+        "0": "Dampak Global",
+        "1": "Jadwal Fleksibel",
+        "2": "Alat Pengajaran Inovatif",
+        "3": "Pengakuan Dan Reputasi",
+        "4": "Kebebasan Kreatif",
+        "5": "Uangkan Keahlian Anda",
+        "6": "Pengembangan Profesional",
+        "7": "Peluang Jaringan"
+      },
+      "button": "Jadilah instruktur"
+    },
+    "testimonials": {
+      "title": "Testimoni Siswa",
+      "description": "Inilah yang dikatakan siswa kami tentang pengalaman belajar transformatif mereka. Cerita nyata, pertumbuhan nyata. Temukan langsung dampak kursus kami terhadap kehidupan mereka.",
+      "student": "Siswa"
+    },
+    "newsletter": {
+      "title": "Tetap Terhubung!",
+      "description": "Berlangganan untuk mendapatkan pembaruan harian (nikmati diskon, promo, dan banyak lagi).",
+      "placeholder": "Masukkan email Anda...",
+      "button": "Berlangganan"
+    },
+    "footer": {
+      "description": "Jelajahi pendekatan transformatif untuk pengembangan keahlian di platform pembelajaran online kami. Temukan dunia pembelajaran baru dan tingkatkan keahlian Anda dengan cara yang unik.",
+      "company": {
+        "title": "Perusahaan",
+        "about": "Tentang Kami",
+        "services": "Layanan",
+        "community": "Komunitas",
+        "testimonials": "Testimoni"
+      },
+      "support": {
+        "title": "Dukungan",
+        "helpCenter": "Pusat Bantuan",
+        "tweetUs": "Tweet Kami",
+        "webinars": "Webinar",
+        "feedback": "Umpan Balik"
+      },
+      "links": {
+        "title": "Tautan",
+        "courses": "Kursus",
+        "becomeTeacher": "Jadi Pengajar",
+        "services": "Layanan",
+        "allInOne": "Semua Dalam Satu"
+      },
+      "copyright": "Hak Cipta © 2024 EduFlow. Seluruh hak cipta dilindungi."
+    }
+  },
+  "player": {
+    "loading": "Memuat...",
+    "errorLoading": "Gagal memuat video.",
+    "retry": "Coba Lagi",
+    "nextLessonIn": "Lesson berikutnya dalam {seconds} detik...",
+    "watchNow": "Tonton Sekarang",
+    "cancel": "Batal",
+    "lessonFinished": "Materi Selesai!",
+    "backToDashboard": "Kembali ke Dashboard",
+    "prev": "Sebelumnya",
+    "next": "Berikutnya",
+    "textLesson": "Materi Teks",
+    "completed": "Selesai",
+    "notEnrolled": "Anda belum terdaftar di kursus ini.",
+    "buyNow": "Beli Sekarang untuk membuka semua materi"
+  },
+  "auth": {
+    "login": {
+      "title": "Masuk",
+      "description": "Masukkan email dan password untuk masuk ke akun Anda",
+      "email": "Email",
+      "emailPlaceholder": "email@contoh.com",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••",
+      "submit": "Masuk",
+      "googleButton": "Lanjutkan dengan Google",
+      "noAccount": "Belum punya akun?",
+      "register": "Daftar"
+    },
+    "register": {
+      "title": "Daftar",
+      "description": "Buat akun baru untuk mulai belajar",
+      "name": "Nama Lengkap",
+      "namePlaceholder": "John Doe",
+      "email": "Email",
+      "emailPlaceholder": "email@contoh.com",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••",
+      "confirmPassword": "Konfirmasi Password",
+      "confirmPasswordPlaceholder": "••••••••",
+      "submit": "Daftar",
+      "googleButton": "Daftar dengan Google",
+      "hasAccount": "Sudah punya akun?",
+      "login": "Masuk"
+    },
+    "errors": {
+      "invalidCredentials": "Email atau password salah",
+      "loading": "Memuat...",
+      "fields": {
+        "emailInvalid": "Format email tidak valid",
+        "passwordMin": "Password minimal 8 karakter",
+        "nameMin": "Nama minimal 2 karakter",
+        "passwordsMismatch": "Password tidak cocok"
+      }
+    }
+  }
+}

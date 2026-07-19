@@ -1,10 +1,13 @@
 'use client';
 
-import Link from 'next/link';
+import { Link } from '@/i18n/routing';
 import { Button } from '@/components/ui/button';
 import { ChevronDown, Menu } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 export function Navbar() {
+  const t = useTranslations('landing.navbar');
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
@@ -13,19 +16,23 @@ export function Navbar() {
         </Link>
 
         <div className="hidden lg:flex items-center gap-8">
-          <NavLink label="Courses" hasDropdown />
-          <NavLink label="Teachers" hasDropdown />
-          <NavLink label="Offers" hasDropdown />
-          <NavLink label="Contact" />
+          <NavLink label={t('courses')} hasDropdown />
+          <NavLink label={t('teachers')} hasDropdown />
+          <NavLink label={t('offers')} hasDropdown />
+          <NavLink label={t('contact')} />
         </div>
 
         <div className="flex items-center gap-4">
-          <Button variant="ghost" className="text-purple-600 font-semibold hidden sm:inline-flex">
-            Sign In
-          </Button>
-          <Button className="bg-purple-600 hover:bg-purple-700 text-white rounded-full px-6 py-5">
-            Free Trial
-          </Button>
+          <Link href="/auth/login">
+            <Button variant="ghost" className="text-purple-600 font-semibold hidden sm:inline-flex">
+              {t('signIn')}
+            </Button>
+          </Link>
+          <Link href="/auth/register">
+            <Button className="bg-purple-600 hover:bg-purple-700 text-white rounded-full px-6 py-5">
+              {t('freeTrial')}
+            </Button>
+          </Link>
           <Button variant="ghost" size="icon" className="lg:hidden">
             <Menu className="w-6 h-6" />
           </Button>
@@ -43,3 +50,4 @@ function NavLink({ label, hasDropdown }: { label: string; hasDropdown?: boolean 
     </Link>
   );
 }
+

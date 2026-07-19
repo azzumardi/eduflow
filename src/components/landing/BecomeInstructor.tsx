@@ -1,16 +1,19 @@
 import { CheckCircle2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useTranslations } from 'next-intl';
 
 export function BecomeInstructor() {
+  const t = useTranslations('landing.becomeInstructor');
+
   const perks = [
-    'Global Impact',
-    'Flexible Schedule',
-    'Innovative Teaching Tools',
-    'Recognition And Reputation',
-    'Creative Freedom',
-    'Monetize Your Expertise',
-    'Professional Development',
-    'Networking Opportunities',
+    t('perks.0'),
+    t('perks.1'),
+    t('perks.2'),
+    t('perks.3'),
+    t('perks.4'),
+    t('perks.5'),
+    t('perks.6'),
+    t('perks.7'),
   ];
 
   return (
@@ -18,18 +21,17 @@ export function BecomeInstructor() {
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-8 order-2 lg:order-1">
           <div className="space-y-4">
-            <h3 className="text-indigo-950 font-bold text-xl">If You Are A Certified Teacher</h3>
+            <h3 className="text-indigo-950 font-bold text-xl">{t('subtitle')}</h3>
             <h2 className="text-4xl font-bold text-indigo-950 leading-tight">
-              Then <span className="text-purple-600">Become An Instructor</span>
+              {t('titlePart1')} <span className="text-purple-600">{t('titlePart2')}</span>
             </h2>
             <p className="text-gray-500 leading-relaxed">
-              Unlock the opportunity to inspire and educate by joining our team of instructors.
-              If you're a certified teacher, elevate your impact and share your expertise with learners worldwide.
+              {t('description')}
             </p>
           </div>
 
           <div className="space-y-4">
-            <h4 className="text-indigo-950 font-bold text-lg">Enjoy Many Perks</h4>
+            <h4 className="text-indigo-950 font-bold text-lg">{t('perksTitle')}</h4>
             <div className="grid sm:grid-cols-2 gap-y-4 gap-x-8">
               {perks.map((perk) => (
                 <div key={perk} className="flex items-center gap-3">
@@ -41,7 +43,7 @@ export function BecomeInstructor() {
           </div>
 
           <Button className="bg-purple-600 hover:bg-purple-700 text-white rounded-full px-8 py-6 text-lg">
-            Become an instructor
+            {t('button')}
           </Button>
         </div>
 

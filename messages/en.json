@@ -1,0 +1,172 @@
+{
+  "common": {
+    "title": "Eduflow",
+    "home": "Home",
+    "courses": "Courses",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "dashboard": "Dashboard"
+  },
+  "landing": {
+    "navbar": {
+      "courses": "Courses",
+      "teachers": "Teachers",
+      "offers": "Offers",
+      "contact": "Contact",
+      "signIn": "Sign In",
+      "freeTrial": "Free Trial"
+    },
+    "hero": {
+      "title": "Develop your\nskills in a new\nand unique way",
+      "description": "Explore a transformative approach to skill development on our online learning platform. Uncover a new realm of learning experiences and elevate your expertise in unique ways.",
+      "enrollNow": "Enroll Now",
+      "whatIsEduflow": "What's EduFlow?",
+      "statsTitle": "50+ Online Courses",
+      "statsSubtext": "Explore and enjoy",
+      "studentsTitle": "10k+ Online Students"
+    },
+    "searchCourses": {
+      "title": "Search Courses",
+      "placeholder": "Search for over 50+ courses",
+      "button": "Search"
+    },
+    "benefits": {
+      "title": "Benefits From Our Online <br /> Learning",
+      "items": {
+        "onlineDegrees": {
+          "title": "Online Degrees",
+          "description": "Earn accredited degrees from the comfort of your home, opening doors to a world of possibilities."
+        },
+        "shortCourses": {
+          "title": "Short Courses",
+          "description": "Enhance your skills with our concise and focused short courses, designed for quick and effective learning."
+        },
+        "training": {
+          "title": "Training From Experts",
+          "description": "Immerse yourself in knowledge with industry experts guiding you through hands-on experience."
+        },
+        "videoCourses": {
+          "title": "1.5k+ Video Courses",
+          "description": "Dive into a vast library of over 1.5k video courses covering many subjects, offering a visual learning experience."
+        }
+      }
+    },
+    "popularCourses": {
+      "title": "Our Popular Courses",
+      "description": "Discover our most sought-after courses, carefully curated to meet the demands of today's learners. Dive into engaging content crafted for success in every step of your educational journey.",
+      "classes": "Classes",
+      "students": "Students"
+    },
+    "becomeInstructor": {
+      "subtitle": "If You Are A Certified Teacher",
+      "titlePart1": "Then",
+      "titlePart2": "Become An Instructor",
+      "description": "Unlock the opportunity to inspire and educate by joining our team of instructors. If you're a certified teacher, elevate your impact and share your expertise with learners worldwide.",
+      "perksTitle": "Enjoy Many Perks",
+      "perks": {
+        "0": "Global Impact",
+        "1": "Flexible Schedule",
+        "2": "Innovative Teaching Tools",
+        "3": "Recognition And Reputation",
+        "4": "Creative Freedom",
+        "5": "Monetize Your Expertise",
+        "6": "Professional Development",
+        "7": "Networking Opportunities"
+      },
+      "button": "Become an instructor"
+    },
+    "testimonials": {
+      "title": "Student's Testimonials",
+      "description": "Here's what our students have to say about their transformative learning experience. Real stories, real growth. Discover firsthand the impact our courses have had on their lives.",
+      "student": "Student"
+    },
+    "newsletter": {
+      "title": "Get In Touch!",
+      "description": "Subscribe us to get daily updates (enjoy discounts, promos and much more).",
+      "placeholder": "Enter your email...",
+      "button": "Subscribe"
+    },
+    "footer": {
+      "description": "Explore a transformative approach to skill development on our online learning platform. Uncover a new realm of learning experiences and elevate your expertise in unique ways.",
+      "company": {
+        "title": "Company",
+        "about": "About Us",
+        "services": "Services",
+        "community": "Community",
+        "testimonials": "Testimonials"
+      },
+      "support": {
+        "title": "Support",
+        "helpCenter": "Help Center",
+        "tweetUs": "Tweet @ Us",
+        "webinars": "Webinars",
+        "feedback": "Feedback"
+      },
+      "links": {
+        "title": "Links",
+        "courses": "Courses",
+        "becomeTeacher": "Become Teacher",
+        "services": "Services",
+        "allInOne": "All In One"
+      },
+      "copyright": "Copyright © 2024 EduFlow. All rights reserved."
+    }
+  },
+  "player": {
+    "loading": "Loading...",
+    "errorLoading": "Failed to load video.",
+    "retry": "Retry",
+    "nextLessonIn": "Next lesson in {seconds} seconds...",
+    "watchNow": "Watch Now",
+    "cancel": "Cancel",
+    "lessonFinished": "Lesson Completed!",
+    "backToDashboard": "Back to Dashboard",
+    "prev": "Prev",
+    "next": "Next",
+    "textLesson": "Text Lesson",
+    "completed": "Completed",
+    "notEnrolled": "You are not enrolled in this course.",
+    "buyNow": "Buy Now to unlock all lessons"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In",
+      "description": "Enter your email and password to access your account",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••",
+      "submit": "Sign In",
+      "googleButton": "Continue with Google",
+      "noAccount": "Don't have an account?",
+      "register": "Register"
+    },
+    "register": {
+      "title": "Register",
+      "description": "Create a new account to start learning",
+      "name": "Full Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "••••••••",
+      "submit": "Register",
+      "googleButton": "Sign up with Google",
+      "hasAccount": "Already have an account?",
+      "login": "Sign In"
+    },
+    "errors": {
+      "invalidCredentials": "Wrong email or password",
+      "loading": "Loading...",
+      "fields": {
+        "emailInvalid": "Invalid email format",
+        "passwordMin": "Password must be at least 8 characters",
+        "nameMin": "Name must be at least 2 characters",
+        "passwordsMismatch": "Passwords do not match"
+      }
+    }
+  }
+}
